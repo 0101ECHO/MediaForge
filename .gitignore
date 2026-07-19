@@ -1,0 +1,30 @@
+# MediaForge - Git 忽略规则
+
+# === 敏感文件（API Key） ===
+.env
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# === 数据文件 ===
+data/vector_store/
+data/output/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === 系统 ===
+.DS_Store
+Thumbs.db
+
+# === WorkBuddy ===
+.workbuddy/
